@@ -2442,3 +2442,4 @@ timestamp,nws_forecast_high,daily_max_so_far,target_threshold,signal_triggered
 2026-12-23T17:05:56.076072-08:00,[],,,53,53.6,53.6,-0.98,11.0,out_of_window,False,
 2026-12-23T23:24:46.004717-08:00,[],,,59,53.6,53.6,1.27,49.8,out_of_window,False,Stale obs: 50 min old
 2026-12-24T06:59:09.805989-08:00,[],,,,,,,,error,False,Fatal: Expecting value: line 1 column 1 (char 0)
+2026-12-24T12:27:25.889458-08:00,[],,,59,50.0,49.9,1.08,22.4,in_window,False,
