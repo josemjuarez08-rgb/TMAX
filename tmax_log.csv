@@ -2458,3 +2458,4 @@ timestamp,nws_forecast_high,daily_max_so_far,target_threshold,signal_triggered
 2026-12-27T08:38:54.967976-08:00,[],,,58,50.0,50.0,-1.2,38.9,premarket,False,
 2026-12-27T13:00:55.488041-08:00,[],,,,52.0,53.3,1.57,55.9,in_window,False,"NWS forecast error: HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=10); Stale obs: 56 min old"
 2026-12-27T16:43:12.356191-08:00,[],,,58,54.0,54.0,0.0,18.2,out_of_window,False,
+2026-12-27T23:24:29.968389-08:00,[],,,58,54.0,54.0,-1.54,59.5,out_of_window,False,Stale obs: 60 min old
