@@ -2468,3 +2468,4 @@ timestamp,nws_forecast_high,daily_max_so_far,target_threshold,signal_triggered
 2026-12-30T02:22:14.217814-08:00,[],,,59,60.8,60.8,-2.7,47.2,premarket,False,Stale obs: 47 min old
 2026-12-30T09:52:16.560212-08:00,[],,,59,60.8,62.7,0.9,47.3,in_window,False,Stale obs: 47 min old
 2026-12-30T15:13:28.097789-08:00,[],,,59,60.8,60.8,-0.42,38.5,out_of_window,False,
+2026-12-30T19:41:32.384058-08:00,[],,,56,60.8,60.8,-0.94,21.5,out_of_window,False,
